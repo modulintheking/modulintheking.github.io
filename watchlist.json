@@ -1,0 +1,45 @@
+{"items": [
+  {"name": "ASICS Beyond FF Blue", "size": "45", "qty": 1, "target": 90,
+   "offers": [
+     {"shop": "Decathlon", "country": "AT", "shipping": 5.99, "free_over": null,
+      "url": "https://www.decathlon.at/p/herren-volleyballschuhe-asics-beyond-ff-blau/380597/m8999166"},
+     {"shop": "Sports Direct (DELIVERY NOT INCLUDED)", "country": "AT", "shipping": 0, "free_over": null,
+      "url": "https://www.sportsdirect.at/asics-mens-beyond-ff-volleyball-shoes-140816#colcode=14081618"},
+     {"shop": "Breuninger", "country": "AT", "shipping": 5, "free_over": 149,
+      "url": "https://www.breuninger.com/at/marken/asics/indoorschuhe-beyond-ff/1001658154/p/?variant=504cd0726a714d6abaaa206b5f4974d3"},
+     {"shop": "IndoorTrends", "country": "DE", "shipping": 0, "free_over": null,
+      "url": "https://www.indoortrends.de/artikel/asics-beyond-ff/saba-blue-cool-grey/50-5/"}
+  ]},
+  {"name": "Mikasa V300W ball", "size": "5", "qty": 1, "target": 60,
+   "offers": [
+     {"shop": "Decathlon", "country": "AT", "shipping": 5.99, "free_over": null,
+      "url": "https://www.decathlon.at/p/volleyball-grosse-5-mikasa-v300w-gelb-blau/367223/m8948726"},
+     {"shop": "Team-Sport-Kematen", "country": "AT", "shipping": 9.60, "free_over": null,
+      "url": "https://www.team-sport-kematen.at/de/volleyball-mikasa-v300w.html"},
+     {"shop": "Mironet", "country": "AT", "shipping": 8.50, "free_over": null,
+      "url": "https://www.mironet.at/mikasa-v300w-volleyball-fivbzugelassen-18-panels+dp953467/"}
+  ]},
+  {"name": "ALLSIX Volleyball Arm Sleeves VAP500", "size": "", "qty": 1, "target": 10,
+   "offers": [
+     {"shop": "Decathlon", "country": "AT", "shipping": 5.99, "free_over": null,
+      "url": "https://www.decathlon.at/p/armschoner-volleyball-vap500-schwarz/311091/c382m8561779"},
+     {"shop": "Camping Buddies", "country": "DE", "shipping": 5.99, "free_over": null,
+      "url": "https://www.campingbuddies.de/produkt/armschoner-volleyball-vap500-schwarz-2/"}
+  ]},
+  {"name": "Volleyball Arm Sleeves - Kipsta VNL VAP500", "size": "", "qty": 1, "target": 12.99,
+   "offers": [
+     {"shop": "Decathlon", "country": "AT", "shipping": 5.99, "free_over": null,
+      "url": "https://www.decathlon.at/p/armschoner-volleyball-vnl-vap500-blau/375427/c5m8972786"}
+  ]},
+  {"name": "ASICS  GEL-TASK 5", "category": "Shoes", "size": "45", "qty": 1, "target": 62.99,
+   "offers": [
+     {"shop": "Breuninger", "country": "AT", "shipping": 5, "free_over": 149,
+      "url": "https://www.breuninger.com/at/marken/asics/indoorschuhe-gel-task-5/1003104701/p/?variant=6f51dda0a2204b9aa0d2a13343770258"},
+     {"shop": "Intersport", "country": "AT", "shipping": 3.95, "free_over": null,
+      "url": "https://www.intersport.at/p/asics-gel-task-5-volleyballschuhe-iic.asics.1072a133.500.html"},
+     {"shop": "Tennis zone", "country": "AT", "shipping": 8.90, "free_over": 99,
+      "url": "https://tenniszone.at/squash/schuhe/herrenschuhe/asics-gel-task-5-white-dark-pearl/ST116188.1"},
+     {"shop": "Boozt", "country": "DE-AT", "shipping": 6.99, "free_over": null,
+      "url": "https://www.boozt.com/at/de-at/asics/gel-task-5_32991010"}
+  ]}
+]}
